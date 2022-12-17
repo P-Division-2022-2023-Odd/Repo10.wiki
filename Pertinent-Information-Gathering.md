@@ -7,4 +7,8 @@
 |01|Motors,sensors,micro controller,photodiodes,motor drivers,acuators|wheels,weight supporter,casing,shafts,slides,cranes|its mechansim is based on aurdino and bluetooth|This Vehicle can be used to transport many different types of material including pallets, rolls, racks, carts, and containers|SURAJ KAJAGAR|https://edu.3ds.com/en/projects/automatic-material-handling-robot-amhr|
 |02|MG996R Servo Motor ,SG90 Micro Servo Motor ,HC-05 Bluetooth Module ,Arduino Board ,5V 2A DC Power Supply|3D printed parts of the robot arm, 8mm MDF boards,self-tapping screws, gripper, M4 bolts and nuts, mecanum wheels|it works on gripper mecanism and aurdino|transfer of goods , lifting and droping of objects|SURAJ KAJAGAR|https://howtomechatronics.com/arduino-projects/#Arduino_Robot_Arm_and_Mecanum_Wheels_Platform_Automatic_Operation
 |03|
+|------|-------------------------|------------------------------|-----------|------------------|-------------------|------------|
+|1|ACCELERATORS,ALTERNATORS,BATTERIES,CONTROLLERS,CONTACTORS,DISPLAYS,CAMERA,IMPACT DETECTORS,RED LIGHT|CASTERS,WHEELS,CONVEYORS,DOCK EQUIPMENT,ERGONOMICS|A SORTATION CONVEYOR SYSTEM,MECHANICAL POWER TECHNOLOGY,HAND TOOL TECHNOLOGY|SPEED UP MATERIAL MOVEMENT,AVOID DAMAGE TO MATERIAL IN TRANSIT,PROPER EQUIPMENT SHOULD BE SELECTED|N ABHISHEK|https://www.flexqube.com/news/guide-basics-successful-material-handling/
+
+
 
